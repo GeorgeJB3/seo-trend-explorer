@@ -1,0 +1,8 @@
+Copyright (c) 2025 George Baldwin
+
+All rights reserved.
+
+This software and its source code are the exclusive property of George Baldwin.  
+No part of this software may be copied, modified, distributed, or used in any form without explicit written permission from the copyright holder.
+
+Permission to use, copy, modify, or distribute this software can be granted only by the copyright holder through a written license agreement.
